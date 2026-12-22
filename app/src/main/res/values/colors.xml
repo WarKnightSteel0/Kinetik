@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="kinetik_obsidian">#09090D</color>
+    <color name="kinetik_surface">#121218</color>
+    <color name="kinetik_vermilion">#FF4536</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

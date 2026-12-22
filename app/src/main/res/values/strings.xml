@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Kinetik</string>
+    <string name="nav_feed">Feed</string>
+    <string name="nav_vault">Vault</string>
+    <string name="nav_decks">Decks</string>
+    <string name="nav_lab">Lab</string>
+    <string name="hero_badge">FEATURED • ZERO ADS</string>
+    <string name="search_hint">Search cinema, audio, local files…</string>
+    <string name="playback_channel_name">Kinetik Media Playback</string>
+    <string name="playback_channel_desc">Controls for active background video and audio playback</string>
+    <string name="action_play">Play</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_next">Next</string>
+    <string name="action_previous">Previous</string>
+    <string name="action_close">Close</string>
+    <string name="action_download">Save Offline</string>
+    <string name="action_offline_ready">Offline Ready</string>
+    <string name="action_audio_deck">Audio Deck</string>
+    <string name="action_video_mode">Video</string>
+    <string name="action_import_local">Import Local</string>
+    <string name="action_add_stream">Add Stream</string>
+    <string name="action_create_playlist">New Deck</string>
+    <string name="action_clear_cache">Purge Vault</string>
+</resources>

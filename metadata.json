@@ -1,0 +1,6 @@
+{
+  "name": "Kinetik",
+  "description": "High-performance, ad-free open media and local video player with fluid motion UI, offline vault caching, and seamless background audio playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
